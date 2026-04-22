@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Muhammad Yasir</title>
+    <style>
+        /* ========== CSS LANGSUNG DI SINI ========== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        /* Header & Navigasi */
+        header {
+            background: #2c3e50;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin: 0 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 5px 10px;
+            transition: background 0.3s;
+        }
+
+        nav ul li a:hover {
+            background: #e67e22;
+            border-radius: 5px;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+            background: white;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        /* Hero section */
+        .hero {
+            background: #e67e22;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            margin-bottom: 20px;
+        }
+
+        /* Tabel */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border: 1px solid #ddd;
+        }
+
+        th {
+            background: #2c3e50;
+            color: white;
+        }
+
+        /* Gambar */
+        img {
+            display: block;
+            margin: 20px auto;
+            border-radius: 8px;
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            background: #2c3e50;
+            color: white;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        /* ========== RESPONSIVE (Media Query) ========== */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav ul li {
+                margin: 10px 0;
+            }
+            .container {
+                margin: 10px;
+                padding: 15px;
+            }
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            table, th, td {
+                font-size: 14px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                font-size: 14px;
+            }
+            .hero {
+                padding: 30px 10px;
+            }
+            /* Tabel jadi scroll horizontal di HP */
+            .table-responsive {
+                overflow-x: auto;
+            }
+            table {
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#produk">Keahlian</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Bagian Home -->
+        <section id="home">
+            <div class="hero">
+                <h1>Muhammad Yasir</h1>
+                <p>Saya seorang mahasiswa di universitas sangga buana</p>
+            </div>
+        </section>
+
+        <!-- Bagian Tentang -->
+        <section id="tentang">
+            <div class="container">
+                <h2>Tentang Kami</h2>
+                <p>Saya biasa di panggil Yasir, Siswa Lulusan Smk widya dirgantara, dan saya sedang melanjutkan pendidikan di universitas sangga buana ypkp.</p>
+                <!-- ========== PERHATIAN: GANTI NAMA FILE GAMBAR DI BAWAH INI ========== -->
+                <!-- Jika file gambar Anda bernama "foto.jpg" biarkan saja. Jika beda, ganti -->
+                <img src="foto.jpg" alt="Muhammad Yasir" style="width:300px; border-radius:10px; margin-top:15px;">
+            </div>
+        </section>
+
+        <!-- Bagian Keahlian (Produk) -->
+        <section id="produk">
+            <div class="container">
+                <h2>Keahlian</h2>
+                <div class="table-responsive">
+                    <table border="1">
+                        <tr>
+                            <th>Teknologi</th>
+                            <th>Deskripsi</th>
+                            <th>Pengalaman</th>
+                        </tr>
+                        <tr>
+                            <td>Excel</td>
+                            <td>Menengah</td>
+                            <td>1 tahun</td>
+                        </tr>
+                        <tr>
+                            <td>Aplikasi Mobile</td>
+                            <td>Menengah</td>
+                            <td>-</td>
+                        </tr>
+                        <tr>
+                            <td>Triv</td>
+                            <td>Dasar</td>
+                            <td>1-2 bulan</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Kontak -->
+        <section id="kontak">
+            <div class="container">
+                <h2>Hubungi Kami</h2>
+                <p>Email: muhammadyasir0521@gmail.com | Telepon: 083166575255</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Muhammad Yasir. Semua hak dilindungi.</p>
+    </footer>
+</body>
+</html>
